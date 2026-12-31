@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.0 · 2026-12-31
+
+- First tagged release of Agent Collaboration Loop
+- README rewritten: English-first screen, five-stage loop diagram (Mermaid), preliminary-evaluation wording, install placeholder fixed
+- Repo: topics added, Discussions enabled
+
 ## 2.3 · 2026-12-09
 
 - **反向复审补丁**：招式 2「只报现象」补分界线——零猜测禁的是原因假设，事实性已试清单（「重启过、旧版本正常」）必须报，防 agent 重复踩死胡同（多个独立调试指南交叉印证）
