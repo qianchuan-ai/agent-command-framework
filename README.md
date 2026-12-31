@@ -6,7 +6,7 @@
 
 *Stop rewriting prompts. Start designing the collaboration loop.*
 
-[中文版](#中文版) · [The loop](#the-loop) · [Validation](#validation) · [Install](#install)
+[中文版](#中文版) · [The loop](#the-loop) · [Case study](CASE_STUDY.md) · [Validation](#validation) · [Install](#install)
 
 </div>
 
@@ -87,17 +87,23 @@ git clone https://github.com/qianchuan-ai/agent-command-framework.git ~/.workbud
 
 Other agents with a skill mechanism (Codex, Claude.ai upload, etc.): drop the whole folder in the skills directory — the entry file is `SKILL.md`. Web build platforms (Lovable / Bolt.new / v0) have no skills directory: paste `SKILL.md` into the project rules / custom instructions. Same effect.
 
-> Note: the body of `SKILL.md` is written in Chinese. An English edition is next on the list.
+> `SKILL.md` is in English (skill v3.0). The full Chinese edition is kept in [`references/zh-guide.md`](references/zh-guide.md).
 
 ## What is inside
 
 | Path | Purpose |
 | --- | --- |
-| `SKILL.md` | Main framework: 8 moves, a per-round instruction template, 4 mental models, 9 cases, falsifiable conditions, declared boundaries |
-| `FIDELITY.md` | Validation report: the three-arm blind evaluation and its known weaknesses |
+| `SKILL.md` | The skill (English, v3.0): the loop, eight moves, per-round template, heuristics, falsifiable claims, declared boundaries |
+| `CASE_STUDY.md` | The 13-round build this skill was distilled from, failure cases included |
+| `FIDELITY.md` | Validation report: the preliminary blind evaluation and its declared weaknesses |
 | `references/casebook.md` | Case library: 9 case cards, 3 of them failures — all first-hand |
 | `references/voice.md` | 17 sourced quotes |
 | `references/holdout.md` | 4 preserved decision records used as the held-out test |
+| `references/zh-guide.md` | Full Chinese edition of the method (v2.3) |
+| `examples/` | Four worked instruction exchanges: first instruction, failure report, incremental change with a lock, acceptance and deadline |
+| `templates/` | `project-constraints.md`, `iteration-report.md`, `regression-checklist.md` |
+| `docs/` | `installation.md`, `compatibility.md`, `validation.md` |
+| `CONTRIBUTING.md` · `SECURITY.md` · `CITATION.cff` | How to contribute, what to strip before posting, how to cite |
 | `CHANGELOG.md` | Project history |
 
 ## When it triggers
@@ -198,13 +204,20 @@ git clone https://github.com/qianchuan-ai/agent-command-framework.git ~/.workbud
 
 ```
 agent-command-framework/
-├── SKILL.md              # 主框架：8 招式 + 一轮指令五段模板 + 4 心智模型 + 9 案例 + 可证伪条件 + 边界申报
-├── FIDELITY.md           # 验证报告：三臂盲评结果与已知薄弱项
+├── SKILL.md              # 技能主文件（英文 v3.0）：回路 + 八招式 + 一轮指令模板 + 启发式 + 可证伪条件 + 边界
+├── CASE_STUDY.md         # 13 轮实战案例（含失败案例）
+├── FIDELITY.md           # 验证报告：初步盲评结果与已知薄弱项
 ├── CHANGELOG.md          # 更新记录
-└── references/
-    ├── casebook.md       # 案例库：9 张案例卡（含 3 张失败案例），全部一手
-    ├── voice.md          # 原话库：17 段带出处的原文引用
-    └── holdout.md        # 封存件：4 次有岔路的真实决策记录（验证考题底稿）
+├── CONTRIBUTING.md / SECURITY.md / CITATION.cff
+├── references/
+│   ├── casebook.md       # 案例库：9 张案例卡（含 3 张失败案例），全部一手
+│   ├── voice.md          # 原话库：17 段带出处的原文引用
+│   ├── holdout.md        # 封存件：4 次有岔路的真实决策记录（验证考题底稿）
+│   └── zh-guide.md       # 完整中文版方法论（v2.3）
+├── examples/             # 4 份真实指令对照：首轮指令 / 报障 / 带锁定的增量修改 / 验收与截止决策
+├── templates/            # 项目约束、每轮迭代记录、回归清单三份模板
+├── docs/                 # 安装、兼容性（已验证/格式兼容/计划支持）、验证口径
+└── .github/ISSUE_TEMPLATE/  # Bug、兼容性、功能请求三类模板
 ```
 
 ### 诚实的局限

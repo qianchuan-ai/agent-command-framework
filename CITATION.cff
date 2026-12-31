@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this skill in published work, cite it as below."
+title: "Agent Collaboration Loop: a skill for steering AI agents through multi-turn product development"
+type: software
+authors:
+  - name: "Qianchuan"
+    alias: qianchuan-ai
+version: 0.1.0
+date-released: "2026-12-31"
+license: MIT
+repository-code: "https://github.com/qianchuan-ai/agent-command-framework"
+url: "https://github.com/qianchuan-ai/agent-command-framework"
+abstract: >-
+  A skill for multi-round work with conversational AI agents. It covers locking
+  down tuned parameters, reporting symptoms instead of causes, feeding real
+  artifacts, stating acceptance criteria, keeping a verified fallback, and
+  checking the artifact instead of the agent's status. Distilled from one
+  13-round first-hand build and cross-checked against official best practices
+  and practitioner workflows.
+keywords:
+  - ai-agents
+  - prompt-engineering
+  - agent-skills
+  - multi-agent
+  - workflow

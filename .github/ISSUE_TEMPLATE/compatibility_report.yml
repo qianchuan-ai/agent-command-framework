@@ -1,0 +1,47 @@
+name: Compatibility report
+description: You ran the skill on a host for more than two rounds. Tell us what worked and what did not.
+title: "[compat] <host> — tested / partial / failed"
+labels: ["compatibility"]
+body:
+  - type: input
+    id: host
+    attributes:
+      label: Host and version
+      placeholder: e.g. Claude Code 2.x on macOS
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Result
+      options:
+        - Tested — ran more than two rounds and the skill stayed useful
+        - Partial — loaded but some moves did not fit the host
+        - Failed — skill did not load or was ignored
+    validations:
+      required: true
+  - type: input
+    id: install
+    attributes:
+      label: How you installed it
+      placeholder: e.g. cloned into ~/.claude/skills, pasted body into rules file
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened
+      description: Which move or file was involved. Which artifact check did you use to verify.
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date you ran it
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true

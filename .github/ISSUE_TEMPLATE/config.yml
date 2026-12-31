@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Announcements and Q&A
+    url: https://github.com/qianchuan-ai/agent-command-framework/discussions
+    about: Questions about the method or how to install it on a host.

@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.2.0 · 2026-12-31
+
+- `SKILL.md` rewritten as an English execution layer (skill 3.0): the loop, eight moves, per-round template, heuristics, falsifiable claims, declared boundaries; trimmed to fit a single skill load
+- Full Chinese methodology (v2.3) moved to `references/zh-guide.md`; the bilingual trigger phrases stay in the frontmatter description
+- New `CASE_STUDY.md`: the 13-round build, with three failure types (new layer hides old layer, plausible wrong diagnosis, misleading status signals) and what each changed in the method
+- New `examples/` — four worked instruction exchanges from the same record
+- New `templates/` — project constraints, iteration report, regression checklist
+- New `docs/` — installation, compatibility (tested / format-compatible / planned), validation notes
+- New `CONTRIBUTING.md`, `SECURITY.md`, `CITATION.cff`, and three issue templates (bug, compatibility, feature request)
+- README updated: file guide, repo map, English skill notice
 ## v0.1.0 · 2026-12-31
 
 - First tagged release of Agent Collaboration Loop

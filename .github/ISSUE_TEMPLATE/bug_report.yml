@@ -1,0 +1,62 @@
+name: Bug report or case record
+description: Something in the skill gave a wrong or unhelpful answer, or you have a first-hand case worth adding to the casebook.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        First-hand records are the most useful thing you can send. Do not include API keys, private URLs or personal data.
+  - type: dropdown
+    id: host
+    attributes:
+      label: Host
+      description: Which agent were you running?
+      options:
+        - Claude Code
+        - Codex
+        - Cursor / Qoder
+        - WorkBuddy / DeepSeek Harness
+        - Web build platform (Lovable, Bolt.new, v0, Replit Agent, Trae SOLO, other)
+        - Other chat agent
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model and version
+      placeholder: e.g. claude-sonnet-4.5, gpt-5-codex, GLM-5.3-Flash
+  - type: textarea
+    id: situation
+    attributes:
+      label: What was happening
+      description: The situation in two or three sentences. Round number if it was mid-project.
+    validations:
+      required: true
+  - type: textarea
+    id: asked
+    attributes:
+      label: What you sent
+      description: Paste the instruction. Remove secrets first.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: answer
+    attributes:
+      label: What the skill answered
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What it should have said
+      description: Which move or case did it miss? If it invented something, say so.
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Before submitting
+      options:
+        - label: I removed keys, tokens, account names and private URLs.
+          required: true

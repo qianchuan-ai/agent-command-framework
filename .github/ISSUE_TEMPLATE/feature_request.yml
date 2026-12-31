@@ -1,0 +1,40 @@
+name: Feature or change request
+description: A move, case, template or wording change you think the skill needs.
+title: "[idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: incident
+    attributes:
+      label: What happened that the skill does not cover
+      description: One concrete incident, not a general wish.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you propose
+      description: New move, new case card, change to a template, or a wording change.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where it would go
+      options:
+        - SKILL.md (execution layer)
+        - references/casebook.md (a new case)
+        - references/zh-guide.md (Chinese full edition)
+        - templates/
+        - examples/
+        - docs/
+        - other
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: House rules
+      options:
+        - label: This comes from a real incident and I can describe the artifact that proved it.
+          required: true
+        - label: I did not strengthen any claim about the evaluation.
+          required: true
