@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.2.1 · 2027-01-01
+
+- `docs/compatibility.md`: Claude Code 2.1.309 tested — skill loads and is usable when invoked; automatic selection fired once in five prompts; naming the skill in the prompt worked. Codex 0.171.0: installed, `codex exec` could not complete (model provider connection errors), marked not verified
+- `docs/validation.md`: replication log added — one paired prompt on Claude Code, no difference between arms when the skill was not selected
+- `README.md`: two SVG diagrams (the five-stage loop, one-round two-ways comparison), plus a note on naming the skill if a host does not select it
+- `docs/assets/loop.svg`, `docs/assets/good-vs-bad.svg`
+
 ## v0.2.0 · 2026-12-31
 
 - `SKILL.md` rewritten as an English execution layer (skill 3.0): the loop, eight moves, per-round template, heuristics, falsifiable claims, declared boundaries; trimmed to fit a single skill load

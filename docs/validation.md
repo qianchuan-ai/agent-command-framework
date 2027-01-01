@@ -37,3 +37,24 @@ The evaluation questions and the held-out decisions are reproducible:
 - Scoring: four dimensions, 5 points each — requirement retention, correction correctness, regression risk control, final delivery completeness.
 
 If you run it and the skill does not win, open an issue with the raw answers. Negative results are welcome here; they make the claims smaller and more useful.
+
+## Replication log
+
+### 2027-01-01 — Claude Code, one paired prompt (author-run, not blind)
+
+Goal: a smaller, cheaper check than the 10-task paired test. One question, two arms, same CLI and model (`claude -p`, model reported as `xing4.1-preview`): with the skill installed in `.claude/skills/` (Claude Code 2.1.309) versus a bare directory.
+
+Question: "Iteration 5 — the agent reset parameters tuned last round and a new feature broke the old sound. Deadline tomorrow. What now?"
+
+| Arm | Response | Author's score (5-point, same four dimensions) |
+| --- | --- | --- |
+| With skill | Generic triage: freeze work, snapshot the project, restore values by hand, isolate the new feature, put parameters in a separate file with a `DO NOT OVERWRITE` comment | 12/20 — no lock-down clause, no regression list, no reserve move |
+| Bare | Generic triage: freeze work, `git init` + commit, recover values from session history, write recovered values to a file | 12/20 |
+
+Result: **no difference in this pair.** The skill was not invoked by the model on this prompt (see the Claude Code notes in `compatibility.md`); the two answers came from the same generic playbook.
+
+What this does and does not mean:
+
+- It does not overturn the 2026-12-09 evaluation, which was run with a different model (GLM-5.3-Flash) and where the skill was in context.
+- It does show the practical bottleneck on Claude Code: **when the skill is not selected, the answer falls back to generic advice, and selection happened once in five prompts.** Fixing trigger reliability (shorter description, stronger trigger sentences) is worth more than adding another test round.
+- One prompt is not a benchmark. Logged here because it happened, and because the previous numbers are the only ones anyone has.

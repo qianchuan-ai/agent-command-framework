@@ -27,6 +27,9 @@ flowchart LR
     V -. "fails" .-> L
 ```
 
+![The Agent Collaboration Loop: Reserve, Lock, Increment, Verify, Replace](docs/assets/loop.svg)
+
+
 ## What it helps you do
 
 - Preserve critical requirements across iterations
@@ -48,6 +51,11 @@ flowchart LR
 | **Judge by artifacts** | "Done" means a timestamp, a git diff or test output — not the UI saying done, not the agent saying done |
 | **Regression checklist** | End every round with a fixed self-check of existing features, so fixing A doesn't break B |
 | **Plan before big changes** | Anything bigger than one round: ask for a plan and its risks before letting it run |
+
+One round, written two ways:
+
+![One vague sentence versus a five-block round instruction](docs/assets/good-vs-bad.svg)
+
 
 ## Works on any conversational agent
 
@@ -86,6 +94,8 @@ git clone https://github.com/qianchuan-ai/agent-command-framework.git ~/.workbud
 ```
 
 Other agents with a skill mechanism (Codex, Claude.ai upload, etc.): drop the whole folder in the skills directory — the entry file is `SKILL.md`. Web build platforms (Lovable / Bolt.new / v0) have no skills directory: paste `SKILL.md` into the project rules / custom instructions. Same effect.
+
+> If your host does not pick the skill up on its own, name it in the prompt (`use agent-command-framework skill`). On Claude Code 2.1.309 automatic selection fired once in five prompts while naming the skill worked reliably — details in [docs/compatibility.md](docs/compatibility.md).
 
 > `SKILL.md` is in English (skill v3.0). The full Chinese edition is kept in [`references/zh-guide.md`](references/zh-guide.md).
 

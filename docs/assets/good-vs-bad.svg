@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="560" viewBox="0 0 1160 560" role="img" aria-label="One vague sentence versus a five-block round instruction">
+  <defs>
+    <style>
+      .t   { font-family: "Segoe UI", -apple-system, Helvetica, Arial, sans-serif; }
+      .ttl { font-size: 20px; font-weight: 700; }
+      .sub { font-size: 14px; fill: #6b7a90; }
+      .q   { font-size: 18px; fill: #1f3a5f; font-style: italic; }
+      .bad { font-size: 15px; font-weight: 600; fill: #b4472f; }
+      .good{ font-size: 15px; font-weight: 600; fill: #2c6e49; }
+      .k   { font-size: 14px; font-weight: 700; fill: #f4efe4; letter-spacing: 1px; }
+      .v   { font-size: 14px; fill: #1f3a5f; }
+    </style>
+  </defs>
+
+  <rect width="1160" height="560" rx="18" fill="#f4efe4"/>
+
+  <!-- LEFT -->
+  <rect x="40" y="36" width="500" height="488" rx="16" fill="#ffffff" stroke="#e2dccd"/>
+  <text class="t ttl" x="64" y="78" fill="#b4472f">What most people send</text>
+  <text class="t sub" x="64" y="102">One sentence. Four accidents, all set up in advance.</text>
+
+  <rect x="64" y="126" width="452" height="78" rx="12" fill="#f4efe4"/>
+  <text class="t q" x="84" y="160">“Make the view better,</text>
+  <text class="t q" x="84" y="186">and don’t break the game.”</text>
+
+  <g class="t">
+    <circle cx="76" cy="244" r="9" fill="#b4472f"/><text class="bad" x="100" y="250">No lock → the agent resets tuned values</text>
+    <circle cx="76" cy="290" r="9" fill="#b4472f"/><text class="bad" x="100" y="296">No definition of “won” → the agent invents one</text>
+    <circle cx="76" cy="336" r="9" fill="#b4472f"/><text class="bad" x="100" y="342">No artifact to check → you trust the self-report</text>
+    <circle cx="76" cy="382" r="9" fill="#b4472f"/><text class="bad" x="100" y="388">No regression list → a break goes unnoticed</text>
+  </g>
+  <text class="t sub" x="64" y="446">Result: a finished-looking round, and you find the damage yourself</text>
+  <text class="t sub" x="64" y="468">in the screenshot — one round too late.</text>
+  <text class="t sub" x="64" y="500">From round 9 of the build in CASE_STUDY.md.</text>
+
+  <!-- RIGHT -->
+  <rect x="572" y="36" width="548" height="488" rx="16" fill="#ffffff" stroke="#e2dccd"/>
+  <text class="t ttl" x="596" y="78" fill="#2c6e49">The five-block instruction</text>
+  <text class="t sub" x="596" y="102">Same round, written so it cannot go wrong quietly.</text>
+
+  <g class="t">
+    <rect x="596" y="126" width="500" height="62" rx="10" fill="#1f3a5f"/>
+    <text class="k" x="612" y="146">LOCK</text>
+    <text class="v" x="612" y="164" style="fill:#e6ecf5">WINDOW_HALF, CHARGE_MS must not change;</text>
+    <text class="v" x="612" y="180" style="fill:#e6ecf5">do not modify the charge function.</text>
+  </g>
+  <g class="t">
+    <rect x="596" y="198" width="500" height="62" rx="10" fill="#1f3a5f"/>
+    <text class="k" x="612" y="218">TASK</text>
+    <text class="v" x="612" y="236" style="fill:#e6ecf5">Add look-around: stops on release. Won = fully</text>
+    <text class="v" x="612" y="252" style="fill:#e6ecf5">stopped within 0.5 s.</text>
+  </g>
+  <g class="t">
+    <rect x="596" y="270" width="500" height="62" rx="10" fill="#1f3a5f"/>
+    <text class="k" x="612" y="290">EVIDENCE</text>
+    <text class="v" x="612" y="308" style="fill:#e6ecf5">Screenshots, red-boxed, or the raw error text;</text>
+    <text class="v" x="612" y="324" style="fill:#e6ecf5">confirm the filename in the input before sending.</text>
+  </g>
+  <g class="t">
+    <rect x="596" y="342" width="500" height="62" rx="10" fill="#1f3a5f"/>
+    <text class="k" x="612" y="362">ACCEPT</text>
+    <text class="v" x="612" y="380" style="fill:#e6ecf5">Build timestamp + three screenshots. </text>
+    <text class="v" x="612" y="396" style="fill:#e6ecf5">Do not just say done.</text>
+  </g>
+  <g class="t">
+    <rect x="596" y="414" width="500" height="62" rx="10" fill="#1f3a5f"/>
+    <text class="k" x="612" y="434">REGRESS</text>
+    <text class="v" x="612" y="452" style="fill:#e6ecf5">Charge feel / water marker / BGM — report</text>
+    <text class="v" x="612" y="466" style="fill:#e6ecf5">each one, pass or fail.</text>
+  </g>
+  <text class="t good" x="596" y="504">One extra minute per round, none of the four accidents.</text>
+</svg>

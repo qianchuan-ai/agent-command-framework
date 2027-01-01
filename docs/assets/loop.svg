@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="470" viewBox="0 0 1160 470" role="img" aria-label="Agent Collaboration Loop: Reserve, Lock, Increment, Verify, Replace">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f3a5f"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b4472f"/>
+    </marker>
+    <style>
+      .t  { font-family: "Segoe UI", -apple-system, Helvetica, Arial, sans-serif; }
+      .h  { font-size: 26px; font-weight: 700; fill: #f4efe4; }
+      .n  { font-size: 15px; font-weight: 600; fill: #c9d3e3; letter-spacing: 1px; }
+      .s  { font-size: 15px; fill: #1f3a5f; }
+      .cap{ font-size: 14px; fill: #6b7a90; }
+      .bad{ font-size: 15px; font-weight: 600; fill: #b4472f; }
+    </style>
+  </defs>
+
+  <rect width="1160" height="470" rx="18" fill="#f4efe4"/>
+  <text class="t" x="40" y="52" font-size="21" font-weight="700" fill="#1f3a5f">The Agent Collaboration Loop</text>
+  <text class="t cap" x="40" y="78">Every round goes through the same five stages. The loop matters more than the wording of one prompt.</text>
+
+  <!-- boxes -->
+  <g class="t">
+    <g>
+      <rect x="40" y="130" width="190" height="128" rx="14" fill="#1f3a5f"/>
+      <text class="n" x="60" y="162">1</text>
+      <text class="h" x="60" y="198">Reserve</text>
+      <text class="cap" x="60" y="226" fill="#c9d3e3">publish a working</text>
+      <text class="cap" x="60" y="244" fill="#c9d3e3">version first</text>
+    </g>
+    <g>
+      <rect x="262" y="130" width="190" height="128" rx="14" fill="#1f3a5f"/>
+      <text class="n" x="282" y="162">2</text>
+      <text class="h" x="282" y="198">Lock</text>
+      <text class="cap" x="282" y="226" fill="#c9d3e3">tuned values become</text>
+      <text class="cap" x="282" y="244" fill="#c9d3e3">red lines</text>
+    </g>
+    <g>
+      <rect x="484" y="130" width="190" height="128" rx="14" fill="#1f3a5f"/>
+      <text class="n" x="504" y="162">3</text>
+      <text class="h" x="504" y="198">Increment</text>
+      <text class="cap" x="504" y="226" fill="#c9d3e3">one change per round,</text>
+      <text class="cap" x="504" y="244" fill="#c9d3e3">state what counts as won</text>
+    </g>
+    <g>
+      <rect x="706" y="130" width="190" height="128" rx="14" fill="#1f3a5f"/>
+      <text class="n" x="726" y="162">4</text>
+      <text class="h" x="726" y="198">Verify</text>
+      <text class="cap" x="726" y="226" fill="#c9d3e3">judge by the artifact,</text>
+      <text class="cap" x="726" y="244" fill="#c9d3e3">not status words</text>
+    </g>
+    <g>
+      <rect x="928" y="130" width="190" height="128" rx="14" fill="#1f3a5f"/>
+      <text class="n" x="948" y="162">5</text>
+      <text class="h" x="948" y="198">Replace</text>
+      <text class="cap" x="948" y="226" fill="#c9d3e3">swap behind an interface</text>
+      <text class="cap" x="948" y="244" fill="#c9d3e3">paved earlier</text>
+    </g>
+  </g>
+
+  <!-- forward arrows -->
+  <g stroke="#1f3a5f" stroke-width="3" fill="none">
+    <line x1="230" y1="194" x2="256" y2="194" marker-end="url(#arr)"/>
+    <line x1="452" y1="194" x2="478" y2="194" marker-end="url(#arr)"/>
+    <line x1="674" y1="194" x2="700" y2="194" marker-end="url(#arr)"/>
+    <line x1="896" y1="194" x2="922" y2="194" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- loop back arrow: Replace -> Reserve -->
+  <g class="t">
+    <path d="M1023,258 L1023,368 L135,368 L135,264" fill="none" stroke="#8a97a8" stroke-width="2.5" stroke-dasharray="8 7" marker-end="url(#arr)"/>
+    <rect x="455" y="352" width="250" height="30" rx="8" fill="#f4efe4"/>
+    <text class="cap" x="465" y="372">next round: nothing was ever lost</text>
+  </g>
+
+  <!-- fail arrow: Verify -> Lock -->
+  <g class="t">
+    <path d="M801,130 C801,96 357,96 357,124" fill="none" stroke="#b4472f" stroke-width="2.5" marker-end="url(#arrRed)"/>
+    <rect x="468" y="84" width="222" height="28" rx="8" fill="#f4efe4"/>
+    <text class="bad" x="478" y="103">round fails → lock, do not redo</text>
+  </g>
+
+  <text class="t cap" x="40" y="432">Sources: one 13-round first-hand build (CASE_STUDY.md), official agent best practices, practitioner workflows. Move outline in SKILL.md.</text>
+</svg>
