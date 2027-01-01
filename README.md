@@ -6,7 +6,7 @@
 
 *Stop rewriting prompts. Start designing the collaboration loop.*
 
-[中文版](#中文版) · [The loop](#the-loop) · [Case study](CASE_STUDY.md) · [Validation](#validation) · [Install](#install)
+[中文版](#中文版) · [The loop](#the-loop) · [Case study](CASE_STUDY.md) · [Validation](#validation) · [Install](#install) · [Write-up](https://dev.to/qianchuanai/the-hard-part-of-ai-coding-is-managing-the-loop-47ke)
 
 </div>
 
