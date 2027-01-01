@@ -20,6 +20,8 @@ git clone https://github.com/qianchuan-ai/agent-command-framework.git <your code
 
 If your Codex setup only supports a custom instructions file, copy `SKILL.md` into it and point the agent at `references/casebook.md` when a case matters.
 
+Tested on Codex CLI 0.171.0 (2027-01-01): the skill loads and answers with the five-block template when the prompt names it. Two provider notes from that run: Codex needs an endpoint that speaks the `/v1/responses` API (`wire_api = "responses"`), and it sends a `web_search` tool on every request. If your endpoint rejects that tool (`RESPONSES_FEATURE_NOT_SUPPORTED`), add `web_search = "disabled"` under your `~/.codex/config.toml`.
+
 ## Cursor, Qoder and other IDE agents
 
 These agents read project rules rather than a skills folder. Copy the body of `SKILL.md` (below the frontmatter) into the rules file, and keep the `references/` folder inside the project so the rule can tell the agent to open it.

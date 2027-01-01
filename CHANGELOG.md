@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.2 · 2027-01-01
+
+- `docs/compatibility.md`: Codex CLI 0.171.0 tested on `xing4.1-preview` through a `/v1/responses` provider — skill loads when named in the prompt and changes the answer (five-block template, cases C01 + C03, time box, rollback); one plain prompt answered generically. Codex test notes added
+- `docs/installation.md`: Codex section gains the provider notes from the test (`wire_api = "responses"`, `web_search = "disabled"` when the endpoint rejects the `web_search` tool)
+
 ## v0.2.1 · 2027-01-01
 
 - `docs/compatibility.md`: Claude Code 2.1.309 tested — skill loads and is usable when invoked; automatic selection fired once in five prompts; naming the skill in the prompt worked. Codex 0.171.0: installed, `codex exec` could not complete (model provider connection errors), marked not verified
